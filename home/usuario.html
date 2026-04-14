@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Minha Conta</title>
+  <link rel="stylesheet" href="../style/usuario.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+    
+<button class="btn-voltar" onclick="voltarPagina()">
+  <i class="bi bi-arrow-left"></i>
+</button>
+
+<div class="container">
+  <h1>Minha Conta</h1>
+
+<!-- EXIBIÇÃO NORMAL -->
+<div id="dadosUsuario"></div>
+
+<button id="btnEditar">Editar Dados</button>
+
+<!-- FORMULÁRIO (COMEÇA ESCONDIDO) -->
+<form id="formEditar" style="display:none;">
+  <input type="text" name="nome" id="nome" placeholder="Digite o nome">
+  <input type="text" name="sobrenome" id="sobrenome" placeholder="Digite o sobrenome">
+  <input type="text" name="matricula" id="matricula" placeholder="Digite a matricula">
+  <input type="text" name="curso" id="curso" placeholder="Digite o curso">
+  <input type="text" name="telefone" id="telefone" placeholder="Digite o telefone">
+  <input type="password" name="senha" id="senha" placeholder="Nova senha">
+
+  <button type="submit">Salvar</button>
+  <button type="button" id="cancelar">Cancelar</button>
+</form>
+
+  <div class="acoes">
+    <button onclick="excluirConta()">Excluir Conta</button>
+    <button onclick="logout()">Sair</button>
+  </div>
+</div>
+
+<script src="../js/usuario.js"></script>
+</body>
+</html>

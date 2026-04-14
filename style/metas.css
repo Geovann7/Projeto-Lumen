@@ -1,0 +1,232 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.conteudo {
+  margin-top: 120px; /* espaço pra navbar */
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+  background-color: rgba(255,255,255,0.9);
+}
+
+/* Paleta */
+:root {
+  --primary: #e67e22;   /* laranja queimado */
+  --primary-dark: #d35400;
+  --secondary: #2980b9; /* azul para ações */
+  --text-dark: #2c3e50;
+}
+
+/* Fundo degradê suave */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(
+    180deg,
+    #ebb564 0%,   /* amarelo-alaranjado escuro */
+    #f5b041 35%,  /* tom mais suave */
+    #ffffff  120%   /* branco ocupa menos da metade */
+  );
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  color: var(--text-dark);
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  padding: 50px;
+}
+
+/* Cabeçalho */
+h1 {
+  text-align: center;
+  color: var(--primary);
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.usuario {
+  text-align: center;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Seções */
+h2 {
+  color: var(--text-dark);
+  margin-bottom: 20px;
+  border-left: 6px solid var(--primary);
+  padding-left: 12px;
+  font-size: 1.4rem;
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+input, textarea {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 6px rgba(230,126,34,0.4);
+  outline: none;
+}
+
+/* Botões */
+button {
+  background: var(--primary);
+  border: none;
+  border-radius: 10px;
+  padding: 14px 20px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: var(--primary-dark);
+  transform: scale(1.03);
+}
+
+/* Metas */
+.meta {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.meta:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.meta-text {
+  font-size: 1.1rem;
+  color: var(--text-dark);
+}
+
+.meta-text strong::after {
+  content: ":";
+  margin-right: 6px;
+}
+
+/* Botões de ação */
+.acoes button {
+  margin-left: 10px;
+  background: var(--secondary);
+}
+
+.acoes button:hover {
+  background: #1f6391;
+}
+
+.meta {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.meta-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta-titulo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e67e22;
+  margin-bottom: 5px;
+}
+
+.meta-descricao {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Calendário */
+
+input[type="date"] {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--text-dark);
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+input[type="date"]:hover {
+  border-color: var(--primary);
+}
+
+/* Focus (quando clica) */
+input[type="date"]:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 6px rgba(230,126,34,0.4);
+  outline: none;
+}
+
+/* Ícone do calendário (Chrome) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(48%) sepia(90%) saturate(500%) hue-rotate(350deg);
+  transition: transform 0.2s ease;
+}
+
+/* Efeito ao passar o mouse no ícone */
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  transform: scale(1.2);
+}
+
+/* Data dentro da meta */
+.meta-data {
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Destaque leve */
+.meta-data::before {
+  content: "";
+}
